@@ -7,5 +7,7 @@ Hi, I'm Shravali and I'm currently an undergraduate student at Northeastern Univ
 The purpose of this repository is for the assignments and projects I complete in my Web Development course here at Northeastern.
 
 [Link to the hosted environment on Heroku](https://dashboard.heroku.com/apps/reddy-shravali-webdev) 
+
 Link to my project 
+
 Link to my assignments
